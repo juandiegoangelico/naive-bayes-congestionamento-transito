@@ -2,7 +2,7 @@
 
 Estudo de caso (dataset sintético) aplicando um classificador Naïve Bayes Categórico
 para prever ocorrência de Congestionamento Grave em vias arteriais, no contexto da
-disciplina de Simulação — PPGTG/UFSC.
+disciplina de Simulação.
 
 ## Estrutura
 
